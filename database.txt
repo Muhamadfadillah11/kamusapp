@@ -1,0 +1,4 @@
+makan=eat
+buku=book
+lari=run
+minum=drink

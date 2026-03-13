@@ -1,0 +1,3 @@
+buku=book
+makan=eat
+lari=run
